@@ -125,7 +125,7 @@ GitHub</a>
 <div style="border: 1px solid #E2E0D9; border-radius: 12px; padding: 28px; background: #FBFAF7">
 <h3 style="margin: 0; font-size: 19px">Requêtage &amp; données</h3>
 <ul style="margin: 16px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 8px; color: #3E4A57; font-size: 16px">
-<li><strong style="color: #15202B">SQL</strong> — PostgreSQL, BigQuery</li>
+<li><strong style="color: #15202B">SQL</strong> — PostgreSQL, BigQuery, DuckDB</li>
 <li><strong style="color: #15202B">dbt</strong> — modélisation et transformation</li>
 <li><strong style="color: #15202B">Git / GitHub</strong> — versionnage, travail en équipe</li>
 </ul>
@@ -137,6 +137,7 @@ GitHub</a>
 <li><strong style="color: #15202B">Scikit-learn</strong> — premiers modèles de ML</li>
 <li><strong style="color: #15202B">Matplotlib, Seaborn</strong> — analyse exploratoire</li>
 <li><strong style="color: #15202B">Plotly, Dash</strong> — visualisations interactives</li>
+<li><strong style="color: #15202B">Streamlit</strong> — applications data</li>
 </ul>
 </div>
 <div style="border: 1px solid #E2E0D9; border-radius: 12px; padding: 28px; background: #FBFAF7">
@@ -169,7 +170,29 @@ GitHub</a>
 <a href="https://github.com/falendrir" target="_blank" rel="noopener" style="font-weight: 600; font-size: 16px; min-height: 44px; display: inline-flex; align-items: center">Tous les dépôts sur GitHub →</a>
 </div>
 
-<article style="margin-top: 40px; background: #FFFFFF; border: 1px solid #E2E0D9; border-radius: 16px; overflow: hidden; display: flex; flex-wrap: wrap">
+<article style="margin-top: 40px; background: #FFFFFF; border: 1px solid #E2E0D9; border-radius: 16px; overflow: hidden; display: flex; flex-wrap: wrap-reverse">
+<div style="flex: 1 1 420px; min-width: 0; padding: 36px; display: flex; flex-direction: column; gap: 18px">
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; padding: 4px 10px; border-radius: 6px; background: #EEF0F3">Python</span>
+<span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; padding: 4px 10px; border-radius: 6px; background: #EEF0F3">DuckDB</span>
+<span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; padding: 4px 10px; border-radius: 6px; background: #EEF0F3">SQL</span>
+<span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; padding: 4px 10px; border-radius: 6px; background: #EEF0F3">Streamlit</span>
+<span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; padding: 4px 10px; border-radius: 6px; background: #EEF0F3">Plotly</span>
+</div>
+<h3 style="margin: 0; font-size: 28px; line-height: 1.25">FEC — du fichier comptable au tableau de bord</h3>
+<dl style="margin: 0; display: flex; flex-direction: column; gap: 14px; font-size: 16px">
+<div><dt style="font-weight: 600">Question métier</dt><dd style="margin: 2px 0 0; color: #3E4A57">Comment lire rapidement la santé financière d'une société à partir de son Fichier des Écritures Comptables (FEC) ?</dd></div>
+<div><dt style="font-weight: 600">Démarche</dt><dd style="margin: 2px 0 0; color: #3E4A57">Génération de FEC fictifs, chargement dans DuckDB, puis tableau de bord et états comptables : soldes intermédiaires de gestion, balance et grand livre.</dd></div>
+</dl>
+<div style="margin-top: auto; display: flex; flex-wrap: wrap; gap: 12px">
+<a href="https://github.com/falendrir/ProjetFecData" target="_blank" rel="noopener" style="text-decoration: none; display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border-radius: 8px; background: #15202B; color: #FFFFFF; font-weight: 600; font-size: 15px">Code source</a>
+
+</div>
+</div>
+<img src="assets/img_fec.png" alt="Tableau de bord financier généré à partir d'un FEC fictif" style="flex: 1 1 420px; min-width: 0; width: 100%; max-height: 460px; object-fit: cover; object-position: top left; display: block; background: #E9E7E1">
+</article>
+
+<article style="margin-top: 24px; background: #FFFFFF; border: 1px solid #E2E0D9; border-radius: 16px; overflow: hidden; display: flex; flex-wrap: wrap">
 <img src="assets/Accueil.png" alt="Tableau de bord Looker Studio du projet Tsunami" style="flex: 1 1 420px; min-width: 0; width: 100%; max-height: 460px; object-fit: cover; object-position: top left; display: block; background: #E9E7E1">
 <div style="flex: 1 1 420px; min-width: 0; padding: 36px; display: flex; flex-direction: column; gap: 18px">
 <div style="display: flex; flex-wrap: wrap; gap: 8px">
